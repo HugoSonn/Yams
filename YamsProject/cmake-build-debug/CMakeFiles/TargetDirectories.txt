@@ -1,0 +1,3 @@
+C:/Users/guss5/CLionProjects/YamsProject_HUGO_HAMZA/cmake-build-debug/CMakeFiles/YamsProjetHamza.dir
+C:/Users/guss5/CLionProjects/YamsProject_HUGO_HAMZA/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/guss5/CLionProjects/YamsProject_HUGO_HAMZA/cmake-build-debug/CMakeFiles/rebuild_cache.dir
